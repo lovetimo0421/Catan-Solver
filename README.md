@@ -1,3 +1,1 @@
-README (Subject to change)
-
-This is the code for our AT Computer Science project for Tabor Academy.
+This is the solver to beat your friends in Catan. 
